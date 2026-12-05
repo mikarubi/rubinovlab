@@ -1,0 +1,79 @@
+---
+pagetitle: "Mika Rubinov Lab | Vanderbilt University"
+description: "The Mika Rubinov Lab builds methods to unify results in data-rich (neuro)scientific fields."
+image: figs/papers/mumap.jpg
+aliases:
+  - code.html
+lightbox: true
+include-in-header:
+  text: |
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Mika Rubinov",
+      "alternateName": "Mikail Rubinov",
+      "jobTitle": "Associate Professor of Biomedical Engineering and Computer Science",
+      "affiliation": {"@type": "CollegeOrUniversity", "name": "Vanderbilt University"},
+      "url": "https://www.rubinovlab.net/",
+      "image": "https://www.rubinovlab.net/figs/people/mika.jpg",
+      "sameAs": [
+        "https://scholar.google.com/citations?user=-HLPnzIAAAAJ",
+        "https://orcid.org/0000-0002-4787-7075",
+        "https://github.com/mikarubi",
+        "https://twitter.com/mika_rubinov",
+        "https://www.linkedin.com/in/mika-rubinov/",
+        "https://bsky.app/profile/mika-rubinov.bsky.social",
+        "https://www.wikidata.org/wiki/Q86839122"
+      ]
+    }
+    </script>
+---
+
+The Mika Rubinov Lab builds [methods](http://abct.rubinovlab.net) to unify [results](https://doi.org/10.48550/arXiv.2508.10045) in data-rich (neuro)scientific [fields](https://doi.org/10.7554/eLife.79559). We are based at Vanderbilt University, and collaborate with leading investigators at Vanderbilt, [UCSF](http://www.capralab.org/), [Janelia](http://www.janelia.org/lab/ahrens-lab), [Weizmann](http://www.weizmann.ac.il/brain-sciences/labs/kawashima/), [ION](http://english.cebsit.cas.cn/lab/muyu/research/), and other places.
+
+:::: {.columns .home-columns}
+::: {.column width="50%"}
+## Code {#code}
+
+-   **[abct](http://abct.rubinovlab.net).** A toolbox for analytical equivalences across unsupervised learning, network science, and imaging/network neuroscience.
+
+-   **[litrev](http://github.com/mikarubi/litrev).** Semi-automated analysis of the network neuroscience literature.
+
+-   **[voluseg](http://voluseg.rubinovlab.net).** Pipeline for volumetric cell segmentation.
+
+-   **[AGENT-P](http://agentp.rubinovlab.net).** An integrated pipeline for transcriptome-wide association studies of neuroimaging phenotypes.
+
+-   **[Time-resolved correlation](http://github.com/rubinovlab/time_resolved_correlation).** A toolbox for the sampling of timeseries with preserved time-resolved correlation.
+
+-   **[Networks/Gradients](http://github.com/rubinovlab/Networks-Gradients-Sampling-Toolbox).** A toolbox for the sampling of timeseries with preserved network or gradient structure.
+
+-   **[Constraint network models](http://github.com/mikarubi/cnm-code).** Graph sampling algorithms with generalized constraints.
+
+-   **[Brain Connectivity Toolbox](http://www.brain-connectivity-toolbox.net).** Toolbox for complex brain network analysis.
+
+## Spin-off
+
+-   **[dbTwin](https://dbtwin.com).** A startup that generates synthetic clinico-genomic datasets with methods developed in the Rubinov Lab.
+:::
+
+::: {.column width="50%"}
+::: {.gallery}
+![](figs/papers/beeb.jpg){group="figs" description="Rubinov M. Circular and unified analysis in network neuroscience. eLife, 2023." fig-alt="Rubinov M. Circular and unified analysis in network neuroscience. eLife, 2023."}
+
+![](figs/papers/genes.jpg){group="figs" description="Hoang N, ..., Capra JA\\*, Rubinov M\\*. Integration of estimated regional gene expression with neuroimaging and clinical phenotypes at biobank scale. PLOS Biology, 2024." fig-alt="Hoang N, ..., Capra JA*, Rubinov M*. Integration of estimated regional gene expression with neuroimaging and clinical phenotypes at biobank scale. PLOS Biology, 2024."}
+
+![](figs/papers/glia.jpg){group="figs" description="Mu Y\\*, Bennett DV\\*, Rubinov M\\*, ..., Ahrens MB. Glia accumulate evidence that actions are futile and suppress unsuccessful behavior. Cell, 2019." fig-alt="Mu Y*, Bennett DV*, Rubinov M*, ..., Ahrens MB. Glia accumulate evidence that actions are futile and suppress unsuccessful behavior. Cell, 2019."}
+
+![](figs/papers/mumap.jpg){group="figs" description="Rubinov M. Unifying equivalences across unsupervised learning, network science, and imaging/network neuroscience. arXiv, 2025." fig-alt="Rubinov M. Unifying equivalences across unsupervised learning, network science, and imaging/network neuroscience. arXiv, 2025."}
+
+![](figs/papers/templospoo.jpg){group="figs" description="Nanda A, ..., Rubinov M. Time-resolved correlation of distributed brain activity tracks E-I balance and accounts for diverse scale-free phenomena. Cell Reports, 2023." fig-alt="Nanda A, ..., Rubinov M. Time-resolved correlation of distributed brain activity tracks E-I balance and accounts for diverse scale-free phenomena. Cell Reports, 2023."}
+
+![](figs/papers/macaque.jpg){group="figs" description="Nanda A, ..., Rubinov M. Time-resolved correlation of distributed brain activity tracks E-I balance and accounts for diverse scale-free phenomena. Cell Reports, 2023." fig-alt="Nanda A, ..., Rubinov M. Time-resolved correlation of distributed brain activity tracks E-I balance and accounts for diverse scale-free phenomena. Cell Reports, 2023."}
+
+![](figs/papers/gradients.jpg){group="figs" description="Nanda A, Rubinov M. Unbiased and efficient sampling of timeseries reveals redundancy of brain network and gradient structure. NeuroImage, 2023." fig-alt="Nanda A, Rubinov M. Unbiased and efficient sampling of timeseries reveals redundancy of brain network and gradient structure. NeuroImage, 2023."}
+
+![](figs/papers/spandrels.jpg){group="figs" description="Rubinov M. Constraints and spandrels of interareal connectomes. Nature Communications, 2016." fig-alt="Rubinov M. Constraints and spandrels of interareal connectomes. Nature Communications, 2016."}
+:::
+:::
+::::

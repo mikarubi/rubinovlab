@@ -1,0 +1,51 @@
+---
+pagetitle: "People | Rubinov Lab"
+lightbox:
+  loop: true
+listing:
+  - id: members
+    contents: people.yml
+    template: people.ejs
+    sort: false
+    include:
+      group: members
+  - id: alumni
+    contents: people.yml
+    template: people.ejs
+    sort: false
+    include:
+      group: alumni
+---
+
+
+::: {.lab-gallery layout-ncol=3}
+![](figs/people/lab_photo_football_team.jpg){.lightbox group="lab" fig-alt="Lab members on a lawn outside a building"}
+
+![](figs/people/lab_photo_meet.jpg){.lightbox group="lab" fig-alt="Lab members around a restaurant table"}
+
+![](figs/people/lab_photo.jpg){.lightbox group="lab" fig-alt="Lab members on a video call, shown on an underwater reef background"}
+
+![](figs/people/lab_photo_move.jpg){.lightbox group="lab" fig-alt="Lab members in a meeting room holding cups"}
+
+![](figs/people/lab_photo_rockband.jpg){.lightbox group="lab" fig-alt="Lab members in a group selfie"}
+
+![](figs/people/lab_photo_house.jpg){.lightbox group="lab" fig-alt="Lab members seated on a porch at night"}
+:::
+
+::: {.text-center}
+*Lab members*
+:::
+
+---
+
+::: {#members}
+:::
+
+::: {.text-center}
+*Alumni*
+:::
+
+---
+
+::: {#alumni}
+:::
