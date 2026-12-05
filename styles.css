@@ -1,0 +1,36 @@
+/* Additions to Quarto's cosmo theme. Breakpoints follow Bootstrap: 576px, 768px, 992px. */
+
+/* Two-column blocks: stack on phones */
+@media (width < 768px) {
+  .columns { flex-direction: column; }
+  .columns .column { width: 100% !important; }
+}
+
+/* Navbar: center the page links when the navbar is expanded */
+@media (width >= 992px) {
+  .navbar-container { position: relative; }
+  #navbarCollapse .navbar-nav { position: absolute; left: 50%; transform: translateX(-50%); }
+}
+
+/* Home: Code heading level with the top of the figures */
+.home-columns { margin-top: 1.5rem; }
+.home-columns h2:first-child { margin-top: 0; }
+
+/* Home: figures in two columns */
+.gallery { columns: 2; column-gap: 1rem; }
+@media (width < 576px) { .gallery { columns: 1; } }
+.gallery > * { break-inside: avoid; margin-bottom: 1.5rem; }
+.gallery img { display: block; width: 100%; border: 1px solid var(--bs-border-color); }
+
+/* People: square photo with the name below */
+.team-card { max-width: 300px; margin: 0 auto; border: 1px solid var(--bs-border-color); }
+.team-card p { margin: 0; }
+.team-card img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: top; }
+.team-card .name { padding: 0.75rem; text-align: center; font-weight: bold; }
+
+/* People: lab photos cropped to 4:3 */
+.lab-gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+@media (width < 768px) {
+  .lab-gallery .quarto-layout-row { flex-direction: row; }
+  .lab-gallery .quarto-layout-cell:not(:last-child) { margin-right: 0.5rem; }
+}

@@ -1,0 +1,4 @@
+Sitemap: https://www.rubinovlab.net/sitemap.xml
+
+User-agent: *
+Allow: /

@@ -1,0 +1,187 @@
+---
+pagetitle: "Papers | Rubinov Lab"
+---
+
+#.  Tang K, Hoang N, Sardaripour N, Capra JA, Rubinov M.\
+    Associating estimated gene expression with neuroimaging phenotypes across people and brain regions with AGENT-P.\
+    bioRxiv, 2026, <http://doi.org/10.64898/2026.11.29.770010>
+
+#.  Abbasi A, Nanda A, Dang W, Singh B, Wang Z, Constantinidis C, Rubinov M.\
+    Disentanglement of persistent and dynamic neural substrates of working memory.\
+    bioRxiv, 2026, <http://doi.org/10.64898/2026.11.05.764743>
+
+#.  Ruetten VMS, Zheng W, Siwanowicz I, Mensh BD, Eddison M, Hu A, Chi Y, Lemire AL, Guo C, Kadobianskyi M, Renz M, Lelek-Greskovic S, He Y, Close K, Ihrke G, Dev A, Petruncio A, Wan Y, Zhang R, Fishman MC, Engert F, Judkewitz B, Rubinov M, Keller PJ, Satou C, Yu G, Tillberg PW, Sahani M, Ahrens MB.\
+    Imaging cellular activity across all organs reveals body-wide circuits.\
+    Nature, 2026, <http://doi.org/10.1038/s41586-026-10979-6>
+
+#.  Chen W, James B, Ruetten VMS, Banala S, Wei Z, Yang X, Fleishman G, Siwanowicz I, Rubinov M, Delahanty J, Fishman MC, Engert F, Sahani M, Lavis LD, Fitzgerald JE, Ahrens MB.\
+    Whole-brain, all-optical interrogation of neuronal dynamics underlying gut and vascular interoception in zebrafish.\
+    Nature Communications, 2026, <http://doi.org/10.1038/s41467-026-76242-8>
+
+#.  Kundert-Obando K, Pourmotabbed H, Kaur K, Wang S, Lagandara JG, Goodale SE, Martin C, Morgan VL, Englot DJ, Uddin LQ, Rubinov M, Chang C.\
+    Arousal state alters brain network switching and moderates cognitive task performance.\
+    bioRxiv, 2026, <http://doi.org/10.64898/2026.03.09.710652>
+
+#.  Lim JX, Wei Z, Narayan S, Zhang Y, Hasseman JP, Kolb I, Zheng J, Sheikhattar A, Mi X, Zheng W, Yang X, Beriashvili M, Fleishman G, Wee CL, de Zeeuw C, Yu G, Babadi B, Rubinov M, Looger LL, Bergles DE, Fitzgerald JE, Ahrens MB.\
+    Astrocyte-induced internal state transitions reshape brainwide sensory, integrative, and motor computations.\
+    bioRxiv, 2026, <http://doi.org/10.64898/2026.02.05.704034>
+
+#.  Feng S, Coursey SE, Nolin SA, Zürcher NR, Wey HY, Polimeni JR, Villien M, Bhanot A, Rosen BR, Rubinov M, Hooker JM, Chen JE.\
+    Energetic implications of fMRI-based nodal complex network metrics: a complex picture unfolds across diverse brain states.\
+    bioRxiv, 2026, <http://doi.org/10.64898/2026.01.08.694967>
+
+#.  Rubinov M.\
+    Unifying equivalences across unsupervised learning, network science, and imaging/network neuroscience.\
+    arXiv, 2025, <http://doi.org/10.48550/arXiv.2508.10045>, <http://abct.rubinovlab.net>
+
+#.  Rubinov M.\
+    Equivalences between network modularity and diverse low-dimensional representations.\
+    NeurIPS Workshop on Unifying Representations in Neural Models (UniReps), 2025, <http://openreview.net/forum?id=C8b7ne3rbl>
+
+#.  Hoang N, Sardaripour N, Ramey GD, Schilling K, Liao E, Chen Y, Park JH, Bledsoe X, Landman BA, Gamazon ER, Benton ML, Capra JA\*, Rubinov M\*. \[\*Equal last authors\].\
+    Integration of estimated regional gene expression with neuroimaging and clinical phenotypes at biobank scale.\
+    PLOS Biology, 2024, <http://doi.org/10.1371/journal.pbio.3002782>
+
+#.  Rubinov M.\
+    Distinctions between brain structure, complexity, and function.\
+    Comment on “Does the brain behave like a (complex) network? I. Dynamics” by Papo and Buldú.\
+    Physics of Life Reviews, 2024, <http://doi.org/10.1016/j.plrev.2024.05.006>
+
+#.  Rubinov M.\
+    Circular and unified analysis in network neuroscience.\
+    eLife, 2023, <http://doi.org/10.7554/eLife.79559>\
+    \[Commentary: The Transmitter, <http://doi.org/10.53053/TWXR3992>\]
+
+#.  Nanda A, Rubinov M.\
+    Unbiased and efficient sampling of timeseries reveals redundancy of brain network and gradient structure.\
+    NeuroImage, 2023, <http://doi.org/10.1016/j.neuroimage.2023.120110>
+
+#.  Nanda A, Johnson G, Mu Y, Ahrens MB, Chang C, Englot DJ, Breakspear M, Rubinov M.\
+    Time-resolved correlation of distributed brain activity tracks E-I balance and accounts for diverse scale-free phenomena.\
+    Cell Reports, 2023, <http://doi.org/10.1016/j.celrep.2023.112254>
+
+#.  Yang E, Zwart MF, James B, Rubinov M, Wei Z, Narayan S, Vladimirov N, Mensh BD, Fitzgerald JE, Ahrens MB.\
+    A brainstem integrator for self-location memory and positional homeostasis in zebrafish.\
+    Cell, 2022, <http://doi.org/10.1016/j.cell.2022.11.022>
+
+#.  McGuinness I, Abou-Khalil B, Rubinov M, Gallagher MJ.\
+    Network connectivity in primary generalized tonic-clonic seizures.\
+    Clinical Neurophysiology, 2022, <http://doi.org/10.1016/j.clinph.2022.02.024>
+
+#.  González HFJ, Narasimhan S, Johnson GW, Wills KE, Haas KF, Konrad PE, Chang C, Morgan VL, Rubinov M, Englot DJ.\
+    Role of the nucleus basalis as a key network node in temporal lobe epilepsy.\
+    Neurology, 2021, <http://doi.org/10.1212/wnl.0000000000011523>
+
+#.  Mu Y\*, Bennett DV\*, Rubinov M\*, Narayan S, Yang CT, Tanimoto M, Mensh BD, Looger LL, Ahrens MB.\
+    Glia accumulate evidence that actions are futile and suppress unsuccessful behavior.\
+    Cell, 2019, <http://doi.org/10.1016/j.cell.2019.05.050>\
+    \[\*Equal first authors\]
+
+#.  Chen JE, Rubinov M, Chang C.\
+    Methods and considerations for dynamic analysis of functional MR imaging data.\
+    Neuroimaging Clinics of North America, 2017, <http://doi.org/10.1016/j.nic.2017.06.009>
+
+#.  Bolt T, Nomi JS, Rubinov M, Uddin LQ.\
+    Correspondence between evoked and intrinsic functional brain network configurations.\
+    Human Brain Mapping, 2017, <http://doi.org/10.1002/hbm.23500>
+
+#.  Rubinov M.\
+    Constraints and spandrels of interareal connectomes.\
+    Nature Communications, 2016, <http://doi.org/10.1038/ncomms13812>
+
+#.  Ypma RJ, Moseley RL, Holt RJ, Rughooputh N, Floris D, Chura LR, Spencer MD, Baron-Cohen S, Suckling J, Bullmore E, Rubinov M.\
+    Default mode hypoconnectivity underlies a sex-related autism spectrum.\
+    Biological Psychiatry: CNNI, 2016, <http://doi.org/10.1016/j.bpsc.2016.04.006>
+
+#.  Rittman T, Rubinov M, Vértes PE, Patel A, Ginestet C, Ghosh BCP, Barker RA, Spillantini MG, Bullmore ET, Rowe JB.\
+    Regional expression of the MAPT gene is associated with loss of hubs in brain networks and cognitive impairment in Parkinson’s disease and progressive supranuclear palsy.\
+    Neurobiology of Aging, 2016, <http://doi.org/10.1016/j.neurobiolaging.2016.09.001>
+
+#.  Lowe MJ, Sakaie KE, Beall EB, Calhoun VD, Bridwell DA, Rubinov M, Rao SM.\
+    Modern methods for interrogating the human connectome.\
+    Journal of the International Neuropsychological Society, 2016, <http://doi.org/10.1017/s1355617716000060>
+
+#.  Crossley NA, Mechelli A, Ginestet C, Rubinov M, Bullmore ET, McGuire P.\
+    Altered hub functioning and compensatory activations in the connectome: A meta-analysis of functional neuroimaging studies in schizophrenia.\
+    Schizophrenia Bulletin, 2016, <http://doi.org/10.1093/schbul/sbv146>
+
+#.  Rubinov M\*, Ypma RJ\*, Watson C, Bullmore ET.\
+    Wiring cost and topological participation of the mouse brain connectome.\
+    Proceedings of the National Academy of Sciences USA, 2015, <http://doi.org/10.1073/pnas.1420315112>\
+    \[\*Equal first authors\]
+
+#.  Rubinov M.\
+    Comment: Neural networks in the future of neuroscience research.\
+    Nature Reviews Neuroscience, 2015, <http://doi.org/10.1038/nrn4042>
+
+#.  Moseley RL, Ypma RJ, Holt RJ, Floris D, Chura LR, Spencer MD, Baron-Cohen S, Suckling J, Bullmore E, Rubinov M.\
+    Whole-brain functional hypoconnectivity as an endophenotype of autism in adolescents.\
+    NeuroImage: Clinical, 2015, <http://doi.org/10.1016/j.nicl.2015.07.015>
+
+#.  Geerligs L, Rubinov M, Cam-CAN, Henson RN.\
+    State and trait components of functional connectivity: Individual differences vary with mental state.\
+    Journal of Neuroscience, 2015, <http://doi.org/10.1523/jneurosci.1324-15.2015>
+
+#.  Harrington DL, Rubinov M, Durgerian S, Mourany L, Reece C, Koenig K, Bullmore E, Long JD, Paulsen JS, PREDICT-HD, Rao SM.\
+    Network topology and functional connectivity disturbances precede the onset of Huntington’s disease.\
+    Brain, 2015, <http://doi.org/10.1093/brain/awv145>
+
+#.  Kruschwitz JD, List D, Waller L, Rubinov M, Walter H.\
+    GraphVar: a user-friendly toolbox for comprehensive graph analyses of functional brain connectivity.\
+    Journal of Neuroscience Methods, 2015, <http://doi.org/10.1016/j.jneumeth.2015.02.021>
+
+#.  Alstott J, Panzarasa P, Rubinov M, Bullmore ET, Vértes PE.\
+    A unifying framework for measuring weighted rich clubs.\
+    Scientific Reports, 2014, <http://doi.org/10.1038/srep07258>
+
+#.  Patel AX, Kundu P, Rubinov M, Jones PS, Vértes PE, Ersche KD, Suckling J, Bullmore ET.\
+    A wavelet method for modeling and despiking motion artifacts from resting-state fMRI time series.\
+    NeuroImage, 2014, <http://doi.org/10.1016/j.neuroimage.2014.03.012>
+
+#.  Rubinov M, Bullmore E.\
+    Fledgling pathoconnectomics of psychiatric disorders.\
+    Trends in Cognitive Sciences, 2013, <http://doi.org/10.1016/j.tics.2013.10.007>
+
+#.  Rubinov M, Bullmore E.\
+    Schizophrenia and abnormal brain network hubs.\
+    Dialogues in Clinical Neuroscience, 2013, <http://doi.org/10.31887/dcns.2013.15.3/mrubinov>
+
+#.  Rubinov M.\
+    Book Review: “Psychiatry and Clinical Neuroscience: A Primer”.\
+    Psychological Medicine, 2013, <http://doi.org/10.1017/s0033291712002899>
+
+#.  Monti MM, Lutkenhoff ES, Rubinov M, Boveroux P, Vanhaudenhuyse A, Gosseries O, Bruno MA, Noirhomme Q, Boly M, Laureys S.\
+    Dynamic change of global and local information processing in propofol-induced loss and recovery of consciousness.\
+    PLoS Computational Biology, 2013, <http://doi.org/10.1371/journal.pcbi.1003271>
+
+#.  Lizier J, Rubinov M.\
+    Multivariate construction of effective computational networks from observational data.\
+    Max Planck Institute for Mathematics in the Sciences, 2012, preprint 25.
+
+#.  Rubinov M, Bassett DS.\
+    Commentary: Emerging evidence of connectomic abnormalities in schizophrenia.\
+    Journal of Neuroscience, 2011, <http://doi.org/10.1523/jneurosci.0382-11.2011>
+
+#.  Rubinov M, Sporns O, Thivierge JP, Breakspear M.\
+    Neurobiologically realistic determinants of self-organized criticality in networks of spiking neurons.\
+    PLoS Computational Biology, 2011, <http://doi.org/10.1371/journal.pcbi.1002038>
+
+#.  Rubinov M, Sporns O.\
+    Weight-conserving characterization of complex functional brain networks.\
+    NeuroImage, 2011, <http://doi.org/10.1016/j.neuroimage.2011.03.069>
+
+#.  Rubinov M, Sporns O.\
+    Complex network measures of brain connectivity: Uses and interpretations.\
+    NeuroImage, 2010, <http://doi.org/10.1016/j.neuroimage.2009.10.003>
+
+#.  Rubinov M, Sporns O, van Leeuwen C, Breakspear M.\
+    Symbiotic relationship between brain structure and dynamics.\
+    BMC Neuroscience, 2009, <http://doi.org/10.1186/1471-2202-10-55>
+
+#.  Rubinov M, McIntosh AR, Valenzuela MJ, Breakspear M.\
+    Simulation of neuronal death and network recovery in a computational model of distributed cortical activity.\
+    American Journal of Geriatric Psychiatry, 2009, <http://doi.org/10.1097/jgp.0b013e318187137a>
+
+#.  Rubinov M, Knock SA, Stam CJ, Micheloyannis S, Harris AW, Williams LM, Breakspear M.\
+    Small-world properties of nonlinear brain activity in schizophrenia.\
+    Human Brain Mapping, 2009, <http://doi.org/10.1002/hbm.20517>
