@@ -1,0 +1,74 @@
+/* Layout details carried over from the Weebly theme of rubinovlab.net */
+
+/* two-column blocks (Weebly "multicol"): 15px gutters; stack on phones */
+.columns .column { padding: 0 15px; }
+@media (max-width: 767px) {
+  .columns { flex-direction: column; }
+  .columns .column { width: 100% !important; }
+}
+
+/* Navbar: center the page links on wide screens (Quarto's navbar has only left and right slots);
+   the collapsed menu on narrow screens keeps Quarto's default layout */
+@media (min-width: 992px) {
+  .navbar-container { position: relative; }
+  #navbarCollapse .navbar-nav {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+/* Home: gallery of results (3 columns; 2 on tablets; 1 on phones) */
+.gallery { columns: 3; column-gap: 24px; margin-top: 24px; }
+@media (max-width: 991px) { .gallery { columns: 2; } }
+@media (max-width: 575px) { .gallery { columns: 1; } }
+.gallery > * { break-inside: avoid; margin: 0 0 24px; }
+.gallery img { display: block; width: 100%; border: 1px solid rgba(0, 0, 0, 0.1); }
+
+/* People: centered section labels */
+.section-label { text-align: center; }
+
+/* People: team cards (280 x 280 photo, name below) */
+.team-card {
+  width: 280px;
+  margin: 20px auto;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 2px;
+  background: #ffffff;
+  transition: border 300ms ease-in-out, box-shadow 300ms ease-in-out;
+}
+.team-card:hover {
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.1);
+}
+.team-card p, .team-card figure, .team-card .quarto-figure { margin: 0; }
+.team-card img {
+  display: block;
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  object-position: top;
+}
+.team-card .name {
+  padding: 20px 20px 10px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #4b5155;
+}
+.person .column:last-child { padding-top: 1.5em; }
+
+/* People: lab photo gallery (Quarto lightbox); thumbnails cropped to 4:3, full photo in the lightbox */
+.lab-gallery { margin: 20px 0; }
+.lab-gallery img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 2px;
+}
+/* keep three thumbnails per row on phones (Quarto stacks layout rows below 768px) */
+@media (max-width: 767.98px) {
+  .lab-gallery .quarto-layout-row { flex-direction: row; align-items: flex-start; }
+  .lab-gallery .quarto-layout-cell { margin-right: 8px; }
+  .lab-gallery .quarto-layout-cell:last-child { margin-right: 0; }
+}
