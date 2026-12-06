@@ -18,6 +18,11 @@
   }
 }
 
+/* Home: code and figure columns below the intro; outer edges aligned with the intro,
+   Code heading aligned with the top of the figures */
+.home-columns { margin: 1.5rem -15px 0; }
+.home-columns h2:first-child { margin-top: 0; }
+
 /* Home: gallery of results in the right column (2 columns; 1 on phones) */
 .gallery { columns: 2; column-gap: 16px; }
 @media (max-width: 767px) { .gallery { margin-top: 24px; } }
