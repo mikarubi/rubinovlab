@@ -18,7 +18,7 @@
     "href": "index.html#code",
     "title": "Rubinov Lab",
     "section": "Code",
-    "text": "Code\n\nabct. A toolbox for analytical equivalences across unsupervised learning, network science, and imaging/network neuroscience.\nAGENT-P. An integrated, comprehensive, and accessible pipeline for transcriptome-wide association studies (TWAS) of neuroimaging phenotypes.\nNetworks Gradients Sampling Toolbox. A toolbox for the sampling of timeseries with preserved network or gradient structure.\nTime-resolved correlation toolbox. A toolbox for the sampling of timeseries with preserved time-resolved correlation.\nConstraint network models. Graph sampling algorithms for interareal connectomes.\nVolumetric segmentation. Pipeline for volumetric cell segmentation.\nNetwork neuroscience literature. Pipeline for semi-automated analysis of the network neuroscience literature.\nBrain Connectivity Toolbox. Toolbox for complex brain network analysis."
+    "text": "Code\n\nabct. A toolbox for analytical equivalences across unsupervised learning, network science, and imaging/network neuroscience.\nlitrev. Semi-automated analysis of the network neuroscience literature.\nvoluseg. Pipeline for volumetric cell segmentation.\nAGENT-P. An integrated pipeline for transcriptome-wide association studies of neuroimaging phenotypes.\nTime-resolved correlation. A toolbox for the sampling of timeseries with preserved time-resolved correlation.\nNetworks/Gradients. A toolbox for the sampling of timeseries with preserved network or gradient structure.\nConstraint network models. Graph sampling algorithms with generalized constraints.\nBrain Connectivity Toolbox. Toolbox for complex brain network analysis."
   },
   {
     "objectID": "papers.html",
