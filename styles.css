@@ -18,9 +18,9 @@
   }
 }
 
-/* Home: gallery of results (3 columns; 2 on tablets; 1 on phones) */
-.gallery { columns: 3; column-gap: 24px; margin-top: 24px; }
-@media (max-width: 991px) { .gallery { columns: 2; } }
+/* Home: gallery of results in the right column (2 columns; 1 on phones) */
+.gallery { columns: 2; column-gap: 16px; }
+@media (max-width: 767px) { .gallery { margin-top: 24px; } }
 @media (max-width: 575px) { .gallery { columns: 1; } }
 .gallery > * { break-inside: avoid; margin: 0 0 24px; }
 .gallery img { display: block; width: 100%; border: 1px solid rgba(0, 0, 0, 0.1); }
